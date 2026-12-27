@@ -1,0 +1,17 @@
+# Repositorio publico: nada de datos internos ni de pacientes
+*.pptx
+*.potx
+*.docx
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.zip
+*.png
+*.jpg
+*.jpeg
+.env*
+*.key
+*.pem
+__pycache__/
+salida/
